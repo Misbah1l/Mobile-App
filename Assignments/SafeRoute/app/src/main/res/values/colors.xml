@@ -1,0 +1,11 @@
+
+<resources>
+    <color name="navy">#101B2D</color>
+    <color name="card_navy">#1D2B40</color>
+    <color name="sos_red">#E94255</color>
+    <color name="accent_blue">#55B9E9</color>
+    <color name="mint_green">#54C6A5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_grey">#AAB7CA</color>
+    <color name="black">#000000</color>
+</resources>

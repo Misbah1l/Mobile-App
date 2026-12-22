@@ -1,0 +1,104 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/navy">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Safe Journey"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plan your journey and stay aware of your location."
+            android:textSize="14sp"
+            android:textColor="@color/text_grey"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DESTINATION"
+            android:textColor="@color/mint_green"
+            android:textStyle="bold"
+            android:textSize="13sp"/>
+
+        <EditText
+            android:id="@+id/etDestination"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter your destination"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#B0BEC5"
+            android:singleLine="true"
+            android:padding="12dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/mint_green"/>
+
+        <Button
+            android:id="@+id/btnGetLocation"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Get Current Location"
+            android:layout_marginTop="20dp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/accent_blue"/>
+
+        <TextView
+            android:id="@+id/tvCurrentLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Current Location: Not detected"
+            android:textColor="@color/text_grey"
+            android:textSize="14sp"
+            android:padding="15dp"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnStartJourney"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="START JOURNEY"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/mint_green"/>
+
+        <Button
+            android:id="@+id/btnEndJourney"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="END JOURNEY"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#D93636"/>
+
+        <TextView
+            android:id="@+id/tvJourneyStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Journey Status: Not Started"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:padding="18dp"
+            android:layout_marginTop="25dp"
+            android:background="#1C2B42"/>
+
+    </LinearLayout>
+
+</ScrollView>

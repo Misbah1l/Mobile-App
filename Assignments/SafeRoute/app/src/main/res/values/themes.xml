@@ -1,0 +1,18 @@
+<resources>
+
+    <style name="Base.Theme.SafeRoute"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="colorSecondary">@color/mint_green</item>
+        <item name="android:statusBarColor">@color/navy</item>
+        <item name="android:navigationBarColor">@color/navy</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/navy</item>
+
+    </style>
+
+    <style name="Theme.SafeRoute"
+        parent="Base.Theme.SafeRoute" />
+
+</resources>
